@@ -1,0 +1,28 @@
+/* Shared tokens and primitives. To theme a new app, change only --app-primary (and its dark/light variants). System font, no external resources. */
+:root{
+  --app-primary:#246B4D;--app-primary-light:#E6F3ED;--app-on-primary:#FFFFFF;
+  --accent:#D97732;--accent-light:#FFE8D9;
+  --bg:#F7F8F5;--surface:#FFFFFF;--text:#1F2D28;--text2:#58665F;--border:#D9DDDB;
+  --frame:#1F2D28;--card:20px;--btn:16px;
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme:dark){:root{
+  --app-primary:#3E9B6E;--app-primary-light:#1A3326;--app-on-primary:#0F1311;
+  --accent:#E8894A;--accent-light:#3A2516;
+  --bg:#0F1311;--surface:#1A201C;--text:#EEF2EF;--text2:#A3B0A9;--border:#2C3530;--frame:#2C3530}}
+*{box-sizing:border-box;margin:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:var(--app-primary)}
+a:focus-visible,.btn:focus-visible,.appstore:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.phone{border:10px solid var(--frame);border-radius:46px;overflow:hidden;background:#000;box-shadow:0 24px 48px rgba(31,45,40,.18)}
+.phone img{width:100%}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:56px;padding:0 24px;border-radius:var(--btn);background:var(--app-primary);color:var(--app-on-primary);font-weight:600;font-size:17px;text-decoration:none}
+.btn.soft{background:var(--app-primary-light);color:var(--text)}
+.appstore{display:inline-flex;flex-direction:column;justify-content:center;min-height:56px;padding:0 22px;border-radius:var(--btn);background:#000;color:#fff;font-weight:600;text-decoration:none;font-size:17px;line-height:1.15;border:1px solid #444}
+.appstore small{font-size:11px;font-weight:400}
+.lang{font-size:15px;color:var(--text2)}.lang b{color:var(--text)}
+footer{padding:32px 0;color:var(--text2);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 24px;justify-content:space-between}
+footer a{color:var(--text2)}footer nav{height:auto;display:flex;gap:20px}
